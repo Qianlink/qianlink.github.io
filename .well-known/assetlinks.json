@@ -11,8 +11,8 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "io.github.qianlink.twa",
-      "sha256_cert_fingerprints": ["78:E4:13:2F:FD:1B:A2:8B:40:A2:11:0B:A8:66:75:36:AD:2D:F7:C1:69:3C:7F:89:6F:22:48:4F:8F:4E:75:DB"]
+      "package_name": "io.github.cowpayent.twa",
+      "sha256_cert_fingerprints": ["43:3B:12:96:7F:01:6B:DE:C9:92:29:30:77:15:55:45:0A:D0:6D:8D:A9:D1:77:CC:84:BA:83:4F:69:D2:B3:7F"]
     }
   }
 ]
