@@ -18,5 +18,15 @@
         "43:3B:12:96:7F:01:6B:DE:C9:92:29:30:77:15:55:45:0A:D0:6D:8D:A9:D1:77:CC:84:BA:83:4F:69:D2:B3:7F"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jpay.twa",
+      "sha256_cert_fingerprints": [
+        "78:5C:18:20:32:7F:60:6F:BB:33:19:67:77:69:87:F3:20:C1:C4:B1:73:B3:3D:87:39:73:B0:CA:78:FA:30:AE"
+      ]
+    }
   }
 ]
