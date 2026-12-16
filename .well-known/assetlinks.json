@@ -28,5 +28,15 @@
         "78:5C:18:20:32:7F:60:6F:BB:33:19:67:77:69:87:F3:20:C1:C4:B1:73:B3:3D:87:39:73:B0:CA:78:FA:30:AE"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.hengpay.twa",
+      "sha256_cert_fingerprints": [
+        "BD:4F:C5:0C:F0:41:CA:DB:56:FD:02:59:45:5E:9F:5D:E1:68:F7:4B:E9:64:AE:83:DF:45:64:00:D2:EB:C5:5E"
+      ]
+    }
   }
 ]
